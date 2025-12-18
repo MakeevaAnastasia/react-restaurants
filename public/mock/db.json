@@ -1,0 +1,398 @@
+{
+  "restaurants": [
+    {
+      "id": "1",
+      "name": "Макдоналдс — Газетный",
+      "cuisine": "Бургеры",
+      "deliveryTime": "25-35 мин",
+      "priceLevel": 1,
+      "image": "https://placecats.com/250/201?fit=cover"
+    },
+    {
+      "id": "2",
+      "name": "DimSum & Co — ЦДМ",
+      "cuisine": "Японская • Китайская • Азиатская",
+      "deliveryTime": "40-50 мин",
+      "priceLevel": 2,
+      "image": "https://placecats.com/300/202?fit=cover"
+    },
+    {
+      "id": "3",
+      "name": "Трактир «Пушкин»",
+      "cuisine": "РРР • Европейская",
+      "deliveryTime": "40-50 мин",
+      "priceLevel": 3,
+      "image": "https://placecats.com/301/250?fit=cover"
+    },
+    {
+      "id": "4",
+      "name": "НЯ — NHA1",
+      "cuisine": "Вьетнамская",
+      "deliveryTime": "30-40 мин",
+      "priceLevel": 2,
+      "image": "https://placecats.com/310/220?fit=cover"
+    },
+    {
+      "id": "5",
+      "name": "Точка Дзы — Цветной1",
+      "cuisine": "Вьетнамская",
+      "deliveryTime": "40-50 мин",
+      "priceLevel": 2,
+      "image": "https://placecats.com/300/200?fit=cover"
+    },
+    {
+      "id": "6",
+      "name": "1231",
+      "cuisine": "1211",
+      "deliveryTime": "1111",
+      "priceLevel": 1,
+      "image": "https://placecats.com/300/200?fit=cover"
+    },
+    {
+      "id": "262d",
+      "name": "1",
+      "cuisine": "1",
+      "deliveryTime": "1",
+      "priceLevel": 1,
+      "image": ""
+    }
+  ],
+  "menus": [
+    {
+      "id": "1",
+      "name": "Макдоналдс — Газетный",
+      "cuisine": "Бургеры",
+      "deliveryTime": "25-35 мин",
+      "priceLevel": 1,
+      "menu": {
+        "Закуски": [
+          {
+            "id": 101,
+            "name": "Картофель фри",
+            "description": "Классический картофель фри",
+            "price": 120,
+            "image": "https://placecats.com/300/200?fit=cover?text=Фри"
+          },
+          {
+            "id": 102,
+            "name": "Чизбургер",
+            "description": "С сыром и соусом",
+            "price": 180,
+            "image": "https://placecats.com/300/200?fit=cover?text=Чиз"
+          },
+          {
+            "id": 103,
+            "name": "Наггетсы",
+            "description": "Куриные наггетсы",
+            "price": 200,
+            "image": "https://placecats.com/300/200?fit=cover?text=Наггетсы"
+          }
+        ],
+        "Салаты": [
+          {
+            "id": 104,
+            "name": "Цезарь",
+            "description": "С курицей и соусом Цезарь",
+            "price": 250,
+            "image": "https://placecats.com/300/200?fit=cover?text=Цезарь"
+          },
+          {
+            "id": 105,
+            "name": "Греческий",
+            "description": "С оливками и огурцами",
+            "price": 220,
+            "image": "https://placecats.com/300/200?fit=cover?text=Греческий"
+          }
+        ],
+        "Супы": [
+          {
+            "id": 106,
+            "name": "Луковый суп",
+            "description": "С сырной корочкой",
+            "price": 190,
+            "image": "https://placehold.co/150x100/FF6B6B/FFFFFF?text=Луковый"
+          }
+        ],
+        "Горячие блюда": [
+          {
+            "id": 107,
+            "name": "Биг Мак",
+            "description": "Классический бургер",
+            "price": 280,
+            "image": "https://placehold.co/150x100/FF6B6B/FFFFFF?text=БигМак"
+          },
+          {
+            "id": 108,
+            "name": "Двойной чизбургер",
+            "description": "Два котлеты с сыром",
+            "price": 320,
+            "image": "https://placehold.co/150x100/FF6B6B/FFFFFF?text=Двойной"
+          }
+        ],
+        "Гарниры": [
+          {
+            "id": 109,
+            "name": "Картофельное пюре",
+            "description": "Со сметаной",
+            "price": 150,
+            "image": "https://placehold.co/150x100/FF6B6B/FFFFFF?text=Пюре"
+          }
+        ],
+        "Десерты": [
+          {
+            "id": 110,
+            "name": "Шоколадный молочный коктейль",
+            "description": "С шоколадом и ванильным мороженым",
+            "price": 180,
+            "image": "https://placehold.co/150x100/FF6B6B/FFFFFF?text=Коктейль"
+          },
+          {
+            "id": 111,
+            "name": "Пирожное",
+            "description": "С шоколадной глазурью",
+            "price": 160,
+            "image": "https://placehold.co/150x100/FF6B6B/FFFFFF?text=Пирожное"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3",
+      "name": "Трактир «Пушкин»",
+      "cuisine": "РРР • Европейская",
+      "deliveryTime": "40-50 мин",
+      "priceLevel": 3,
+      "menu": {
+        "Закуски": [
+          {
+            "id": 301,
+            "name": "Сельдь на бородинском хлебе",
+            "description": "С яйцом и огурцом",
+            "price": 240,
+            "image": "https://placehold.co/150x100/45B7D1/FFFFFF?text=Сельдь"
+          },
+          {
+            "id": 302,
+            "name": "Соленья ассорти",
+            "description": "Различные маринованные овощи",
+            "price": 320,
+            "image": "https://placehold.co/150x100/45B7D1/FFFFFF?text=Соленья"
+          },
+          {
+            "id": 303,
+            "name": "Грибы маринованные",
+            "description": "С луком и укропом",
+            "price": 300,
+            "image": "https://placehold.co/150x100/45B7D1/FFFFFF?text=Грибы"
+          },
+          {
+            "id": 304,
+            "name": "Сало домашнее с горчицей",
+            "description": "С хреном и зеленью",
+            "price": 320,
+            "image": "https://placehold.co/150x100/45B7D1/FFFFFF?text=Сало"
+          },
+          {
+            "id": 305,
+            "name": "Малосольная семга",
+            "description": "С лимоном и укропом",
+            "price": 390,
+            "image": "https://placehold.co/150x100/45B7D1/FFFFFF?text=Семга"
+          },
+          {
+            "id": 306,
+            "name": "Язык говяжий с хреном",
+            "description": "Маринованный язык",
+            "price": 350,
+            "image": "https://placehold.co/150x100/45B7D1/FFFFFF?text=Язык"
+          }
+        ],
+        "Салаты": [
+          {
+            "id": 307,
+            "name": "Оливье",
+            "description": "Классический салат",
+            "price": 280,
+            "image": "https://placehold.co/150x100/45B7D1/FFFFFF?text=Оливье"
+          },
+          {
+            "id": 308,
+            "name": "Цезарь",
+            "description": "С курицей и соусом",
+            "price": 320,
+            "image": "https://placehold.co/150x100/45B7D1/FFFFFF?text=Цезарь"
+          }
+        ],
+        "Супы": [
+          {
+            "id": 309,
+            "name": "Борщ",
+            "description": "По-домашнему",
+            "price": 260,
+            "image": "https://placehold.co/150x100/45B7D1/FFFFFF?text=Борщ"
+          },
+          {
+            "id": 310,
+            "name": "Щи",
+            "description": "С квашеной капустой",
+            "price": 240,
+            "image": "https://placehold.co/150x100/45B7D1/FFFFFF?text=Щи"
+          }
+        ],
+        "Горячие блюда": [
+          {
+            "id": 311,
+            "name": "Котлета по-киевски",
+            "description": "С маслом внутри",
+            "price": 450,
+            "image": "https://placehold.co/150x100/45B7D1/FFFFFF?text=Котлета"
+          },
+          {
+            "id": 312,
+            "name": "Жаркое",
+            "description": "С картофелем и овощами",
+            "price": 480,
+            "image": "https://placehold.co/150x100/45B7D1/FFFFFF?text=Жаркое"
+          }
+        ],
+        "Гарниры": [
+          {
+            "id": 313,
+            "name": "Картофельное пюре",
+            "description": "С грибным соусом",
+            "price": 180,
+            "image": "https://placehold.co/150x100/45B7D1/FFFFFF?text=Пюре"
+          },
+          {
+            "id": 314,
+            "name": "Рис",
+            "description": "С овощами",
+            "price": 160,
+            "image": "https://placehold.co/150x100/45B7D1/FFFFFF?text=Рис"
+          }
+        ],
+        "Десерты": [
+          {
+            "id": 315,
+            "name": "Медовик",
+            "description": "С медом и сметаной",
+            "price": 220,
+            "image": "https://placehold.co/150x100/45B7D1/FFFFFF?text=Медовик"
+          },
+          {
+            "id": 316,
+            "name": "Торт \"Наполеон\"",
+            "description": "С заварным кремом",
+            "price": 240,
+            "image": "https://placehold.co/150x100/45B7D1/FFFFFF?text=Наполеон"
+          }
+        ]
+      }
+    },
+    {
+      "id": "7",
+      "name": "PIZZELOVE",
+      "cuisine": "Пицца",
+      "deliveryTime": "15-25 мин",
+      "priceLevel": 2,
+      "menu": {
+        "Закуски": [
+          {
+            "id": 701,
+            "name": "Картофель фри",
+            "description": "Хрустящий картофель",
+            "price": 150,
+            "image": "https://placehold.co/150x100/BB8FCE/FFFFFF?text=Фри"
+          },
+          {
+            "id": 702,
+            "name": "Крылышки барбекю",
+            "description": "С острым соусом",
+            "price": 220,
+            "image": "https://placehold.co/150x100/BB8FCE/FFFFFF?text=Крылышки"
+          }
+        ],
+        "Салаты": [
+          {
+            "id": 703,
+            "name": "Цезарь",
+            "description": "С курицей и пармезаном",
+            "price": 280,
+            "image": "https://placehold.co/150x100/BB8FCE/FFFFFF?text=Цезарь"
+          },
+          {
+            "id": 704,
+            "name": "Греческий",
+            "description": "С оливками и фетой",
+            "price": 260,
+            "image": "https://placehold.co/150x100/BB8FCE/FFFFFF?text=Греческий"
+          }
+        ],
+        "Супы": [
+          {
+            "id": 705,
+            "name": "Томатный суп",
+            "description": "С базиликом и крутонами",
+            "price": 180,
+            "image": "https://placehold.co/150x100/BB8FCE/FFFFFF?text=Томатный"
+          }
+        ],
+        "Горячие блюда": [
+          {
+            "id": 706,
+            "name": "Пепперони",
+            "description": "С колбасой пепперони",
+            "price": 320,
+            "image": "https://placehold.co/150x100/BB8FCE/FFFFFF?text=Пепперони"
+          },
+          {
+            "id": 707,
+            "name": "Маргарита",
+            "description": "С моцареллой и томатами",
+            "price": 280,
+            "image": "https://placehold.co/150x100/BB8FCE/FFFFFF?text=Маргарита"
+          },
+          {
+            "id": 708,
+            "name": "Четыре сыра",
+            "description": "С моцареллой, пармезаном, горгонзолой и рикоттой",
+            "price": 350,
+            "image": "https://placehold.co/150x100/BB8FCE/FFFFFF?text=Четыре"
+          }
+        ],
+        "Гарниры": [
+          {
+            "id": 709,
+            "name": "Картофельное пюре",
+            "description": "С сыром",
+            "price": 160,
+            "image": "https://placehold.co/150x100/BB8FCE/FFFFFF?text=Пюре"
+          },
+          {
+            "id": 710,
+            "name": "Рис",
+            "description": "С грибами",
+            "price": 170,
+            "image": "https://placehold.co/150x100/BB8FCE/FFFFFF?text=Рис"
+          }
+        ],
+        "Десерты": [
+          {
+            "id": 711,
+            "name": "Тирамису",
+            "description": "С кофе и какао",
+            "price": 200,
+            "image": "https://placehold.co/150x100/BB8FCE/FFFFFF?text=Тирамису"
+          },
+          {
+            "id": 712,
+            "name": "Шоколадный фондан",
+            "description": "С шоколадной начинкой",
+            "price": 220,
+            "image": "https://placehold.co/150x100/BB8FCE/FFFFFF?text=Фондан"
+          }
+        ]
+      }
+    }
+  ]
+}

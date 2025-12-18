@@ -1,0 +1,73 @@
+.card {
+  background: white;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: box-shadow 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+
+  position: relative;
+}
+
+.image {
+  height: 128px;
+  background: linear-gradient(90deg, #a855f7, #ec4899);
+}
+
+.info {
+  padding: 1rem;
+}
+
+.name {
+  font-weight: 600;
+  font-size: 1.125rem;
+  margin: 0 0 0.25rem 0;
+}
+
+.cuisine {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin: 0 0 0.25rem 0;
+}
+
+.delivery {
+  font-size: 0.875rem;
+  color: #9ca3af;
+}
+
+.adminTools {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  display: flex;
+  gap: 0.25rem;
+  z-index: 10;
+}
+
+.adminBtn {
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  border: none;
+  cursor: pointer;
+
+  &:hover {
+    opacity: 0.9;
+  }
+}
+
+.editBtn {
+  background-color: #3b82f6; // blue-500
+}
+
+.deleteBtn {
+  background-color: #ef4444; // red-500
+}

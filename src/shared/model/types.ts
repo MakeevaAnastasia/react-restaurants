@@ -1,0 +1,1 @@
+export type PriceLevel = 1 | 2 | 3;

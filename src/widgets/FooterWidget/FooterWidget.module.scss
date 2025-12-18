@@ -1,0 +1,148 @@
+.footer {
+  background-color: #1f2937;
+  color: white;
+  padding-top: 2rem;
+  padding-bottom: 1.5rem;
+  margin-top: 3rem;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.topSection {
+  border-bottom: 1px solid #374151;
+  padding-bottom: 2rem;
+  margin-bottom: 2rem;
+}
+
+.logoSection {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-bottom: 1rem;
+}
+
+.logoUber {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+}
+
+.logoEats {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #10b981;
+}
+
+.langSelect {
+  background-color: #374151;
+  color: white;
+  border: 1px solid #4b5563;
+  border-radius: 0.25rem;
+  padding: 0.5rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.socialIcons {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.socialIcon {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background-color: #374151;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-decoration: none;
+
+  &:hover {
+    background-color: #4b5563;
+  }
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.column h4 {
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.column li {
+  margin-bottom: 0.5rem;
+}
+
+.column a {
+  color: #d1d5db;
+  text-decoration: none;
+  font-size: 0.875rem;
+
+  &:hover {
+    color: #10b981;
+  }
+}
+
+.storeBadges {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.storeBadge {
+  width: 110px;
+  height: 36px;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-decoration: none;
+  font-size: 0.75rem;
+  border-radius: 0.25rem;
+}
+
+.legal {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #374151;
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+.legalLinks {
+  display: flex;
+  gap: 1rem;
+}
+
+.legalLink {
+  color: #9ca3af;
+  text-decoration: none;
+
+  &:hover {
+    color: #d1d5db;
+  }
+}
